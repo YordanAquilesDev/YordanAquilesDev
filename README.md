@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Yordan Aquiles Quirós</h1>
+  <h1>Yordan Aquiles Andres Quiróz</h1>
   <p><strong>Estudiante de Ingeniería de Sistemas e Informática | Desarrollador de Software</strong></p>
 
   <p>
